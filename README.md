@@ -11,7 +11,7 @@
   server=<ip> #server ip
   ssl=false
   ```
-## Useage
+## Usage
 ### Configuration
 |  Varible             | Description                                                                                        | Default             |
 |     :----            |    :----                                                                                           |  :----              |
